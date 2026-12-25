@@ -1,176 +1,114 @@
 <!DOCTYPE html>
-<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
-<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
-<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
-<!--[if gt IE 8]>      <html class="no-js"> <![endif]-->
-<html>
+<html lang="en">
 
 <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <title></title>
-    <meta name="description" content="">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" href="06-04-styles/styles.css" />
-    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aero design and simulation, Kai Hashimoto</title>
+  <meta name="description" content="Designing the Aurora aeroshell: airfoil selection, CAD, CFD and surface analysis over more than 40 iterations.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23222'/%3E%3Ctext x='16' y='22.5' font-size='18' text-anchor='middle' fill='%23F2EFE9'%3E%E6%B5%B7%3C/text%3E%3C/svg%3E">
+  <link rel="preload" href="assets/fonts/NimbusSanL-Reg.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="assets/site.css">
+  <script>document.documentElement.className = 'js'</script>
 </head>
 
 <body>
-    <header>
-        <nav>
-            <div class="logo nav-wrapper" style="text-decoration:none;font-weight:normal"><a href="index.html"></a>
-            </div>
-            <button class="menu-toggle" aria-label="Toggle menu">☰</button>
-            <ul class="menu">
-                <li><a href="index.html">HOME</a></li>
-                <li><a href="projects.html">PROJECTS</a></li>
-                <li><a href="resume.html">RESUME</a></li>
-                <li><a href="mailto:kai.hashimoto1@outlook.com">CONTACT</a></li>
-            </ul>
-        </nav>
-    </header>
-    <img class="project-cover-image" src="06-02-images/06-02-01-pictures/BorealisBackEnd.PNG">
-    <main>
-        <h1>AERO DESIGN / SIMULATION</h1>
-        <div class="main-content">
-            <h2>MOTIVATING PROBLEM</h2>
-            <p>At speeds above 60 km/h, <b>aerodynamic forces can account for ~70% of drag</b> acting on a solar car. It
-                is imperative energy losses by aerodynamics is kept to a minimum. Recall, aerodynamic energy cost is
-                proportional to the <b>cube of the speed!</b> The goal of a good design then becomes to minimize
-                <b>CdA</b> (drag coefficient) both in a straightline and across a range of sideward winds.</p>
-            <p style="text-align: center;"><img style="margin: 0.5rem 0; max-height: 50px; width:100%;"
-                    src="06-02-images\06-02-01-pictures\e_out.svg"></p>
-            <p>For our solar car, this is achieved with a <b>super-streamlined 'aeroshell'</b> to encapsulate the
-                vehicle, doubling as the primary surface to which the solar cells are mounted to. However, this shell
-                must be designed in way to obey the constraints of <b>Manufacturability, Interference, Ergonomics, and
-                    Regulatory Compliance.</b> There are <b>over 80+ System Requirements</b> for the aeroshell alone,
-                with examples such as: </p>
-            <ul class="inline-list">
-                <li><b>Draftability:</b> The upper and lower halves of the car must have a minimum 3° draft for
-                    composites fabrication.</li>
-                <li><b>Unobstructed View:</b> a driver must have 100° of sight to either side of the car.</li>
-                <li><b>Solar Collector Area:</b> Each car is allowed up to 4 square meters of solar cells.</li>
-                <li><b>Front Daytime Running Lights:</b> Must be located at least 400mm apart, and no further back than
-                    200mm from tip of the car.</li>
-            </ul>
-            <p>For the Aurora Project, I was <b>principaly responsible for the design and fabrication of the
-                    aeroshell</b>.</p>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header" data-tone="dark">
+    <a class="wordmark" href="index.html">Kai Hashimoto</a>
+    <nav class="glass" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html" aria-current="page">Projects</a>
+      <a href="resume.html">Resume</a>
+      <a href="mailto:kai.hashimoto1@outlook.com">Contact</a>
+    </nav>
+  </header>
 
+  <main id="main">
+    <section class="cover" data-tone="dark">
+      <img src="assets/img/tunnel-nose.webp" srcset="assets/img/tunnel-nose-s.webp 1200w, assets/img/tunnel-nose.webp 2400w" sizes="100vw" width="2400" height="1500" alt="The Borealis solar car lit from the front in a dark wind tunnel" style="--at: 50% 60%" fetchpriority="high">
+      <h1 class="title">Aero design and simulation</h1>
+      <p><span>CAD, CFD and FEM. I was principally responsible for the design and fabrication of the aeroshell.</span><span>January to July 2024</span></p>
+    </section>
+    <div class="article" data-tone="light">
+    <section class="part">
+      <h2 class="heading">Motivating problem</h2>
+      <div class="copy">
+        <p class="lede">Above 60 km/h, aerodynamic forces can account for about 70% of the drag on a solar car.</p>
+        <p>The energy cost of drag rises with the cube of speed, so it is imperative to keep those losses to a minimum. A good design minimizes CdA, the drag area, both in a straight line and across a range of side winds.</p>
+      </div>
+      <div class="wide equation"><img src="assets/img/e_out.svg" alt="Energy out, from rolling, aerodynamic and incline losses"></div>
+      <div class="copy">
+        <p>We do this with a streamlined aeroshell that encloses the vehicle and doubles as the mounting surface for the solar cells. It has to satisfy manufacturability, interference, ergonomics and regulations. There are over 80 system requirements for the aeroshell alone, such as:</p>
+        <ul>
+        <li><b>Draftability.</b> The upper and lower halves must have at least 3° of draft for composites fabrication.</li>
+        <li><b>Unobstructed view.</b> The driver must have 100° of sight to either side of the car.</li>
+        <li><b>Solar collector area.</b> Each car is allowed up to 4 square meters of solar cells.</li>
+        <li><b>Front daytime running lights.</b> They must sit at least 400 mm apart, and no more than 200 mm back from the tip of the car.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="part">
+      <h2 class="heading">Airfoil selection</h2>
+      <div class="copy">
+        <p>Before any complex 3D CFD, the aeroshell starts from a known airfoil shape. Common options include the NACA 6-series or PARSEC parametrization. With an aspect ratio below 0.5, a 2D flow field is difficult to translate to a 3D car, but it gives me a starting point to refine from.</p>
+      </div>
+      <div class="wide"><figure class="whole"><img src="assets/img/airfoil.webp" width="1027" height="511" alt="Pressure field and streamlines around a symmetric airfoil" loading="lazy"><figcaption>Flow field around a candidate airfoil.</figcaption></figure></div>
+    </section>
+    <section class="part">
+      <h2 class="heading">CAD, sim, validate, repeat</h2>
+      <div class="copy">
+        <p class="lede">We had two months to refine the aeroshell before manufacturing began.</p>
+        <p>I simulated each iteration in CFD, studied it, and changed the design based on what I saw. I used 3DEXPERIENCE ENOVIA for revision control on more than 40 iterations.</p>
+      </div>
+      <div class="wide pair">
+        <figure><img src="assets/img/wireframe.webp" width="1187" height="927" alt="Wireframe of the car with colour-coded construction curves" loading="lazy"><figcaption>Wireframes are colour coded, so the team can see which group an element belongs to.</figcaption></figure>
+        <figure><img src="assets/img/duck.webp" width="1043" height="542" alt="Early aeroshell concept with a tall canopy" loading="lazy"><figcaption>“The Duck” was an early, unfortunate exploration of design.</figcaption></figure>
+        <figure><img src="assets/img/plm.webp" width="1017" height="801" alt="Revision graph listing aeroshell versions in ENOVIA" loading="lazy"><figcaption>The aeroshell’s revision history in ENOVIA.</figcaption></figure>
+        <figure><img src="assets/img/cfd-tke.webp" width="977" height="665" alt="Turbulent kinetic energy contour on an aeroshell concept" style="--at: 50% 100%" loading="lazy"><figcaption>Turbulent kinetic energy on one of the concepts.</figcaption></figure>
+      </div>
+      <div class="copy">
+        <p>Isophote maps help me spot surface imperfections. Smooth, continuous surfaces keep down the energy needed to move air around the car. Draft analysis confirms the part can be removed from its fiberglass mold after layup.</p>
+      </div>
+      <div class="wide compare" data-tone="light">
+        <div class="panels">
+          <figure role="tabpanel" id="iso-before" aria-labelledby="tab-iso-before"><img src="assets/img/iso-before.webp" width="1490" height="790" alt="Isophote map with uneven stripes, marked in red at the corners and floor" loading="lazy"><figcaption>Warped corners, and undulations along the length of the floor.</figcaption></figure>
+          <figure role="tabpanel" id="iso-after" aria-labelledby="tab-iso-after"><img src="assets/img/iso-after.webp" width="1434" height="619" alt="Isophote map with smoother stripes at the tail" loading="lazy"><figcaption>A smoother tail, but the floor could be better.</figcaption></figure>
         </div>
-        <div class="main-content">
-            <h2>AIRFOIL SELECTION</h2>
-            <p>Without having to run a complex 3D CFD simulations, the design of the aeroshell starts with a selection
-                of a known airfoil shape. Common options include NACA6-Series, or by PARSEC parametrization. While in
-                practice it's quite
-                difficult to translate the observed flowfield in 2D to a 3D car (given the &lt0.5 aspect ratio), this
-                gives me a starting point to further refine the design from.
-            </p>
-            <img class="project-content-image" style="padding-bottom: 1rem;"
-                src="06-02-images\06-02-01-pictures\Screenshot 2025-11-25 173600.png">
+        <div class="glass" role="tablist" aria-label="Isophote maps">
+          <button role="tab" id="tab-iso-before" aria-controls="iso-before" aria-selected="true">Earlier</button>
+          <button role="tab" id="tab-iso-after" aria-controls="iso-after" aria-selected="false">Later</button>
         </div>
-        <div class="main-content">
-            <h2>CAD, SIM, VALIDATE, REPEAT</h2>
-            <p>Below are a few could-be designs of the aeroshell. Wireframe work folders were colour coded to quickly
-                identify which group an element belonged.</p>
-            <div class="distributed-container">
-                <div class="distributed-column">
-                    <img class="project-content-image" style="max-height: 300px;"
-                        src="06-02-images\06-02-01-pictures\wireframe.png">
-                    <p>Colour-coded wireframe. Helps with team wireframe visibility.</p>
-                </div>
-                <div class="distributed-column">
-                    <img class="project-content-image" style="max-height: 300px;"
-                        src="06-02-images\06-02-01-pictures\Screenshot 2025-11-22 114850.png">
-                    <p>'The Duck' was an early, unfortunate exploration of design.</p>
-                </div>
-            </div>
-            <p>The team only had <b>2 months</b> to refine an aeroshell before manufacturing begins. Each iteration is
-                simulated in CFD, studied, then iterated upon using the information available from simulation. I used
-                <b>3DEXPERIENCE ENOVIA PRODUCT LIFECYCLE MANAGEMENT</b> to perform revision control on over 40+
-                iterations of the aeroshell design.</p>
+      </div>
+    </section>
+    <section class="part">
+      <h2 class="heading">Taking shape</h2>
+      <div class="copy">
+        <p>The final aeroshell design, after 40+ iterations, hundreds of hours of CFD and way too many energy drinks. This alone is just a shell. The next step was to prepare the model for manufacturing.</p>
+      </div>
+      <div class="wide"><figure><img src="assets/img/shell-final.webp" width="1167" height="507" alt="Render of the final aeroshell" loading="lazy"><figcaption>The final aeroshell.</figcaption></figure></div>
+    </section>
+    <section class="part">
+      <h2 class="heading">See also</h2>
+      <div class="copy next"><a class="button" href="projects-aurora-mfg.html">Solar car manufacturing</a> <a class="button" href="projects-aurora-overview.html">Solar car energy balance</a></div>
+    </section>
+    </div>
+  </main>
 
-            <div class="distributed-container">
-                <div class="distributed-column">
-                    <img class="project-content-image" style="max-height: 300px;"
-                        src="06-02-images\06-02-01-pictures\aurora-iterations-PLM.png">
-                </div>
-                <div class="distributed-column">
-                    <img class="project-content-image" style="max-height: 300px;"
-                        src="06-02-images\06-02-01-pictures\aurora-would-be-cfd.png">
-                </div>
-            </div>
+  <footer data-tone="dark">
+    <a class="mail" href="mailto:kai.hashimoto1@outlook.com">kai.hashimoto1@outlook.com</a>
+    <div class="foot-links">
+      <a href="https://www.linkedin.com/in/kai-hashimoto/">LinkedIn</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="resume.html">Resume</a>
+      <a href="journals.html">Personal memos</a>
+    </div>
+  </footer>
 
-            <p>I used tools like <b>Isophote Maps</b> help to spot surface imperfections, as creating smooth, continous
-                surfaces is significant as to not increase the energy required for the air to move around the car. On
-                the otherhand, <b>Draft Analysis</b> helps ensure the part can be removed from the fiberglass mold after
-                laying up the composites.</p>
-            <div class="distributed-container">
-                <div class="distributed-column">
-                    <img class="project-content-image" style="max-height: 300px;"
-                        src="06-02-images\06-02-01-pictures\aurora-would-be-iso-harsh.png">
-                    <p>Warped corners, <b>undulations along length of the floor.</b></p>
-                </div>
-                <div class="distributed-column">
-                    <img class="project-content-image" style="max-height: 300px;"
-                        src="06-02-images\06-02-01-pictures\aurora-would-be-iso-less-harsh.png">
-                    <p>Smoother tail, but the floor could be better.</p>
-                </div>
-            </div>
-        </div>
-        <div class="main-content">
-            <h2>TAKING SHAPE</h2>
-            <p>Below is the final aeroshell design. 40+ iterations, <b>hundreds of hours of CFD</b> and way too many
-                energy drinks. Of course, this alone is just a shell. Next steps would be to <b>prepare the model for
-                    manufacturing</b>. </p>
-            <img class="project-content-image" src="06-02-images\06-02-01-pictures\aurora-pre-mfg.png">
-        </div>
-        <div class="main-content">
-            <h2>SEE ALSO</h2>
-            <!--
-                <a class="link-black" href="projects-systems-engineering.html">
-                    <div class="foot-row">
-                        <h3>➤ SYSTEMS ENGINEERING</h3>
-                    </div>
-                </a>
-                -->
-            <a class="link-black" href="projects-aurora-mfg.html">
-                <div class="foot-row">
-                    <h3>➤ MANUFACTURING & DFM</h3>
-                </div>
-            </a>
-            <hr style="margin-top: 1.5rem;">
-            <p></p>
-            <p style="text-align: right;">KH</p>
-        </div>
-    </main>
-
-    <script>
-        const toggle = document.querySelector('.menu-toggle');
-        const menu = document.querySelector('.menu');
-        toggle.addEventListener('click', () => { menu.classList.toggle('show'); });
-    </script>
-    <footer class="container">
-        <div class="foot-element">
-            <div class="foot-row">
-                <div class="foot-column foot-column-50">
-                    <h3></h3>
-                    <p>Hosted on GitHub</p>
-                </div>
-                <div class="foot-column foot-column-25">
-                    <h3><b>CONTACT</b></h3>
-                    <p><a href="mailto:kai.hashimoto1@outlook.com">Email</a></p>
-                    <p><a href="https://www.linkedin.com/in/kai-hashimoto/" target="_blank">LinkedIn</a></p>
-                </div>
-                <div class="foot-column foot-column-25">
-                    <h3><b>DISCOVER</b></h3>
-                    <p><a href="index.html">Home</a></p>
-                    <p><a href="projects.html">Projects</a></p>
-                    <p><a href="resume.html">Resume</a></p>
-                    <p><a href="journals.html">Personal Memos</a></p>
-                </div>
-            </div>
-        </div>
-    </footer>
+  <script src="assets/glass.js"></script>
+  <script src="assets/site.js"></script>
 </body>
 
 </html>

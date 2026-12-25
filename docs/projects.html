@@ -1,181 +1,93 @@
 <!DOCTYPE html>
-<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
-<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
-<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
-<!--[if gt IE 8]>      <html class="no-js"> <![endif]-->
-<html>
+<html lang="en">
 
 <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <title></title>
-    <meta name="description" content="">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" href="06-04-styles/styles.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects, Kai Hashimoto</title>
+  <meta name="description" content="Solar car design, simulation and composite manufacturing projects by Kai Hashimoto.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23222'/%3E%3Ctext x='16' y='22.5' font-size='18' text-anchor='middle' fill='%23F2EFE9'%3E%E6%B5%B7%3C/text%3E%3C/svg%3E">
+  <link rel="preload" href="assets/fonts/NimbusSanL-Reg.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="assets/site.css">
+  <script>document.documentElement.className = 'js'</script>
 </head>
 
 <body>
-    <header>
-        <nav>
-            <div class="logo nav-wrapper" style="text-decoration:none;font-weight:normal"><a href="index.html"></a>
-            </div>
-            <button class="menu-toggle" aria-label="Toggle menu">☰</button>
-            <ul class="menu">
-                <li><a href="index.html">HOME</a></li>
-                <li><a href="projects.html">PROJECTS</a></li>
-                <li><a href="resume.html">RESUME</a></li>
-                <li><a href="mailto:kai.hashimoto1@outlook.com">CONTACT</a></li>
-            </ul>
-        </nav>
-    </header>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header" data-tone="light">
+    <a class="wordmark" href="index.html">Kai Hashimoto</a>
+    <nav class="glass" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html" aria-current="page">Projects</a>
+      <a href="resume.html">Resume</a>
+      <a href="mailto:kai.hashimoto1@outlook.com">Contact</a>
+    </nav>
+  </header>
 
-    <main>
-        <div class="main-content">
-            <!--<div class="wrapper">
-                    <div class="content-side"> -->
-            <h2 style="padding-top: 1.5rem;">PROJECTS</h2>
-            <p>This page showcases some of my favourite projects.</p>
-            <div class="resume-block">
-                <hr>
-                <a class="link-black" href="projects-aurora-overview.html">
-                    <div class="foot-row">
-                        <div class="foot-column-50">
-                            <h3>➤ SOLAR CAR ENERGY BALANCE</h2>
-                                <p>Aurora Project Overview</p>
-                                <p style="font-size: small;">NOV.2023 - SEP.2025</p>
+  <main id="main">
+    <section class="index" data-tone="light">
+      <h1 class="title">Projects</h1>
+      <ul class="index-list">
+        <li class="index-row">
+          <a href="projects-aurora-overview.html">
+            <h2 class="heading">Solar car energy balance</h2>
+            <p>Aurora project overview<br>Nov 2023 to Sep 2025</p>
+            <img src="assets/img/aurora-sun.webp" srcset="assets/img/aurora-sun-s.webp 1200w, assets/img/aurora-sun.webp 2400w" sizes="(max-width: 900px) 100vw, 50vw" width="2400" height="1600" alt="Someone kneeling beside the Aurora solar car at sunset" style="--at: 50% 74%">
+          </a>
+        </li>
+        <li class="index-row">
+          <a href="projects-aero-design.html">
+            <h2 class="heading">Aero design and simulation</h2>
+            <p>CAD, CFD and FEM<br>Jan to Jul 2024</p>
+            <img src="assets/img/cfd-streamlines.webp" width="976" height="479" alt="CFD streamlines passing over the back of a solar car" style="--at: 50% 62%">
+          </a>
+        </li>
+        <li class="index-row">
+          <a href="projects-aurora-mfg.html">
+            <h2 class="heading">Solar car manufacturing</h2>
+            <p>DFM, composites and GD&amp;T<br>Jul 2024 to Jul 2025</p>
+            <img src="assets/img/mold-trim.webp" srcset="assets/img/mold-trim-s.webp 1000w, assets/img/mold-trim.webp 1620w" sizes="(max-width: 900px) 100vw, 50vw" width="1620" height="1080" alt="Four people in respirators trimming the edge of a red fiberglass mold" style="--at: 50% 32%">
+          </a>
+        </li>
+        <li class="index-row">
+          <div>
+            <h2 class="heading">Wind tunnel testing</h2>
+            <p>CFD and validation. Write-up in progress<br>Nov 2024</p>
+            <img src="assets/img/tunnel-team.webp" srcset="assets/img/tunnel-team-s.webp 1000w, assets/img/tunnel-team.webp 2000w" sizes="(max-width: 900px) 100vw, 50vw" width="2000" height="1502" alt="The team standing beside a solar car inside a wind tunnel" style="--at: 50% 66%" loading="lazy">
+          </div>
+        </li>
+        <li class="index-row">
+          <div>
+            <h2 class="heading">Aircraft canopy material selection</h2>
+            <p>CFD, FEA and material science. Write-up in progress<br>Oct to Dec 2025</p>
+            <img src="assets/img/canopy.webp" width="1111" height="668" alt="Turbulence contour around an aircraft fuselage" style="--at: 50% 50%" loading="lazy">
+          </div>
+        </li>
+        <li class="index-row">
+          <div>
+            <h2 class="heading">Retrospect</h2>
+            <p>A memoir. Write-up in progress</p>
+            <img src="assets/img/campus.webp" srcset="assets/img/campus-s.webp 1200w, assets/img/campus.webp 2400w" sizes="(max-width: 900px) 100vw, 50vw" width="2400" height="1600" alt="Kai Hashimoto in a suit, standing beside the Aurora solar car in front of the U of T sign" style="--at: 50% 92%" loading="lazy">
+          </div>
+        </li>
+      </ul>
+    </section>
+  </main>
 
-                        </div>
-                        <div class="foot-column-50 project-block">
-                            <img class="contain-image" src="06-02-images/06-02-01-pictures/363A8210.JPG">
-                        </div>
-                    </div>
-                </a>
-            </div>
-            <div class="resume-block">
-                <hr>
-                <a class="link-black" href="projects-aero-design.html">
-                    <div class="foot-row">
-                        <div class="foot-column-50">
-                            <h3>➤ AERO DESIGN / SIMULATION</h3>
-                            <p>CAD • CFD • FEM</p>
-                            <p style="font-size: small;">JAN.2024 - JUL.2024</p>
+  <footer data-tone="dark">
+    <a class="mail" href="mailto:kai.hashimoto1@outlook.com">kai.hashimoto1@outlook.com</a>
+    <div class="foot-links">
+      <a href="https://www.linkedin.com/in/kai-hashimoto/">LinkedIn</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="resume.html">Resume</a>
+      <a href="journals.html">Personal memos</a>
+    </div>
+  </footer>
 
-                        </div>
-                        <div class="foot-column-50 project-block">
-                            <img class="contain-image"
-                                src="06-02-images/06-02-01-pictures/aurora-mfg-body-screenshot.png">
-                        </div>
-                    </div>
-                </a>
-            </div>
-            <div class="resume-block">
-                <hr>
-                <a class="link-black" href="projects-aurora-mfg.html">
-                    <div class="foot-row">
-                        <div class="foot-column-50">
-                            <h3>➤ SOLAR CAR MFG & DFM</h3>
-                            <p>DFM • Composites • GD&T</p>
-                            <p style="font-size: small;">JUL.2024 - JUL.2025</p>
-
-                        </div>
-                        <div class="foot-column-50 project-block">
-                            <img class="contain-image" src="06-02-images/06-02-01-pictures/IMG_1530.jpg">
-                        </div>
-                    </div>
-                </a>
-            </div>
-            <div class="resume-block">
-                <hr>
-                <div class="foot-row">
-                    <div class="foot-column-50">
-                        <h3>➤ COMING SOON: WIND TUNNEL TESTING</h3>
-                        <p>CFD • Validation</p>
-                        <p style="font-size: small;">NOV.2024</p>
-                    </div>
-                    <div class="foot-column-50 project-block">
-                        <img class="contain-image" src="06-02-images/06-02-01-pictures/IMG_6498.JPG">
-                    </div>
-                </div>
-            </div>
-            <div class="resume-block">
-                <hr>
-                <a class="link-black" href="projects-classes-materials.html">
-                    <div class="foot-row">
-                        <div class="foot-column-50">
-                            <h3>➤ AIRCRAFT CANOPY MATERIAL SELECTION</h3>
-                            <p>CFD • FEA • Material Science</p>
-                            <p style="font-size: small;">OCT.2025 - DEC.2025</p>
-
-                        </div>
-                        <div class="foot-column-50 project-block">
-                            <img class="contain-image" src="06-02-images/06-02-01-pictures/tke-y.png">
-                        </div>
-                    </div>
-                </a>
-            </div>
-            <div class="resume-block">
-                <hr>
-                <div class="foot-row">
-                    <div class="foot-column-50 project-block">
-                        <h3>➤ COMING SOON: RETROSPECT</h3>
-                        <p>A memoir</p>
-                        <p></p>
-
-                    </div>
-                    <div class="foot-column-50 project-block">
-                        <img class="contain-image" src="06-02-images/06-02-01-pictures/DSC05406.jpg">
-                    </div>
-                </div>
-            </div>
-            <div class="resume-block">
-                <hr style="margin-bottom: 1rem;">
-            </div>
-
-            <!--   
-                    </div>                  
-                    <div class="sidebox">
-                        <h2>Menu</h2>
-                        <ul style="padding-left: 2rem;">
-                            <li>menu 1</li>
-                            <li>Aerobody Design / Simulation</li>
-                            <li>menu 3</li>
-                            <li>menu 4</li>
-                        </ul>
-                        <p></p>
-                    </div>
-                </div>
-                
-                 -->
-        </div>
-    </main>
-
-    <script>
-        const toggle = document.querySelector('.menu-toggle');
-        const menu = document.querySelector('.menu');
-        toggle.addEventListener('click', () => { menu.classList.toggle('show'); });
-    </script>
-    <footer class="container">
-        <div class="foot-element">
-            <div class="foot-row">
-                <div class="foot-column foot-column-50">
-                    <h3></h3>
-                    <p>Hosted on GitHub</p>
-                </div>
-                <div class="foot-column foot-column-25">
-                    <h3><b>CONTACT</b></h3>
-                    <p><a href="mailto:kai.hashimoto1@outlook.com">Email</a></p>
-                    <p><a href="https://www.linkedin.com/in/kai-hashimoto/" target="_blank">LinkedIn</a></p>
-                </div>
-                <div class="foot-column foot-column-25">
-                    <h3><b>DISCOVER</b></h3>
-                    <p><a href="index.html">Home</a></p>
-                    <p><a href="projects.html">Projects</a></p>
-                    <p><a href="resume.html">Resume</a></p>
-                    <p><a href="journals.html">Personal Memos</a></p>
-                </div>
-            </div>
-        </div>
-    </footer>
+  <script src="assets/glass.js"></script>
+  <script src="assets/site.js"></script>
 </body>
 
 </html>

@@ -1,144 +1,187 @@
 <!DOCTYPE html>
-<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
-<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
-<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
-<!--[if gt IE 8]>      <html class="no-js"> <![endif]-->
-<html>
+<html lang="en">
 
 <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <title></title>
-    <meta name="description" content="">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" href="06-04-styles/styles.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kai Hashimoto</title>
+  <meta name="description" content="Kai Hashimoto writes code for the factory floor and researches energy prices. Projects, work history and tools.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23222'/%3E%3Ctext x='16' y='22.5' font-size='18' text-anchor='middle' fill='%23F2EFE9'%3E%E6%B5%B7%3C/text%3E%3C/svg%3E">
+  <link rel="preload" href="assets/fonts/NimbusSanL-Reg.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="assets/site.css">
+  <script>document.documentElement.className = 'js'</script>
 </head>
 
 <body>
-    <header>
-        <nav>
-            <div class="logo nav-wrapper" style="text-decoration:none;font-weight:normal"><a href="index.html"></a>
-            </div>
-            <button class="menu-toggle" aria-label="Toggle menu">☰</button>
-            <ul class="menu">
-                <li><a href="index.html">HOME</a></li>
-                <li><a href="projects.html">PROJECTS</a></li>
-                <li><a href="resume.html">RESUME</a></li>
-                <li><a href="mailto:kai.hashimoto1@outlook.com">CONTACT</a></li>
-            </ul>
-        </nav>
-    </header>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header" data-tone="dark">
+    <a class="wordmark" href="index.html">Kai Hashimoto</a>
+    <nav class="glass" aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="resume.html">Resume</a>
+      <a href="mailto:kai.hashimoto1@outlook.com">Contact</a>
+    </nav>
+  </header>
 
-    <main>
-        <img class="project-cover-image" src="06-02-images\06-02-01-pictures\363A8215.JPG">
-        <h1>KAI / 海</h1>
-        <div class="main-content">
-            <div>
-                <h2><a class="link-black" href="#foot">ABOUT</a></h2>
-                <p>My name is <b>Kai Hashimoto</b> and above all, my joy in life is learning. From <b>CAD to SQL, CFD to
-                        metal fabrication</b>, I love to apply what I learn to build interesting projects. Between
-                    2024-2025 I was fortunate to be the Team Manager for <a href="https://www.blueskysolar.org/"
-                        target="_blank">Blue Sky Solar Racing</a>, a 50-student design team where we built our lightest
-                    car yet, the <em>Aurora</em> - Leading the construction of the aero-shell, all the way to
-                    orchestrating the logistics of competing in the <b>2025 Formula Sun Grand Prix.</b></p>
-                <p>Currently, I'm an advisor / board member for the Blue Sky team. My long-term goal is to create an
-                    <b>Enterprise Resource Planner</b> and building a Quadcopter for fun. You can find out more about
-                    these projects and what I do, under the <b>Projects</b> page, as this website serves as both as a
-                    blog and portfolio. </p>
-                <p>As a challenge to myself, this website was made from scratch by me using HTML/CSS/JS without the
-                    assistance of AI tools.</p>
-            </div>
+  <main id="main">
+    <section class="stage" data-tone="dark" aria-label="Introduction and featured projects">
+      <div class="stage-photo is-on" data-for="stage-about" data-tone="dark"><img src="assets/img/campus.webp" srcset="assets/img/campus-s.webp 1200w, assets/img/campus.webp 2400w" sizes="100vw" width="2400" height="1600" alt="Kai Hashimoto in a suit, standing beside the Aurora solar car in front of the U of T sign" style="--at: 50% 100%" fetchpriority="high"></div>
+      <div class="stage-photo" data-for="stage-aurora" data-tone="dark"><img src="assets/img/aurora-hero.webp" srcset="assets/img/aurora-hero-s.webp 1200w, assets/img/aurora-hero.webp 2400w" sizes="100vw" width="2400" height="1900" alt="The Aurora solar car parked in front of a stone building with wooden doors" style="--at: 50% 72%" fetchpriority="low"></div>
+      <div class="stage-photo" data-for="stage-shell" data-tone="dark"><img src="assets/img/tunnel.webp" srcset="assets/img/tunnel-s.webp 1200w, assets/img/tunnel.webp 2400w" sizes="100vw" width="2400" height="1675" alt="Smoke streaming over the Borealis solar car in a dark wind tunnel, with a green laser line on its side" style="--at: 50% 100%" fetchpriority="low"></div>
+      <div class="stage-photo" data-for="stage-molds" data-tone="dark"><img src="assets/img/mold-trim.webp" srcset="assets/img/mold-trim-s.webp 1000w, assets/img/mold-trim.webp 1620w" sizes="100vw" width="1620" height="1080" alt="Four people in respirators trimming the edge of a red fiberglass mold" style="--at: 50% 30%" fetchpriority="low"></div>
+      <div class="stage-top">
+        <h1 class="display">Kai / <span lang="ja">海</span></h1>
+        <div>
+          <p class="lede">I’m Kai Hashimoto, I write code for the factory floor and research energy prices.</p>
+          <p>Chemical and robotics engineering at the University of Toronto, graduating April 2027.</p>
         </div>
-        <div class="main-content">
-            <h2 style="margin-bottom: -1rem;" id="foot">HIGHLIGHTS</h2>
-            <div class="resume-block">
-                <hr>
-                <a class="link-black" href="projects-aurora-overview.html">
-                    <div class="foot-row">
-                        <div class="foot-column-50">
-                            <h3>➤ SOLAR CAR ENERGY BALANCE</h2>
-                                <p>Aurora Project Overview</p>
-                                <p style="font-size: small;">NOV.2023 - SEP.2025</p>
-
-                        </div>
-                        <div class="foot-column-50 project-block">
-                            <img class="contain-image" src="06-02-images/06-02-01-pictures/363A8210.JPG">
-                        </div>
-                    </div>
-                </a>
-            </div>
-            <div class="resume-block">
-                <hr>
-                <a class="link-black" href="projects-aero-design.html">
-                    <div class="foot-row">
-                        <div class="foot-column-50">
-                            <h3>➤ AERO DESIGN / SIMULATION</h3>
-                            <p>CAD • CFD • FEM</p>
-                            <p style="font-size: small;">JAN.2024 - JUL.2024</p>
-
-                        </div>
-                        <div class="foot-column-50 project-block">
-                            <img class="contain-image"
-                                src="06-02-images/06-02-01-pictures/aurora-mfg-body-screenshot.png">
-                        </div>
-                    </div>
-                </a>
-                <hr>
-            </div>
+      </div>
+      <div class="stage-bottom">
+        <div class="glass" role="tablist" aria-label="Featured projects">
+          <button role="tab" id="tab-about" aria-controls="stage-about" aria-selected="true">About</button>
+          <button role="tab" id="tab-aurora" aria-controls="stage-aurora" aria-selected="false">Aurora</button>
+          <button role="tab" id="tab-shell" aria-controls="stage-shell" aria-selected="false">Aeroshell</button>
+          <button role="tab" id="tab-molds" aria-controls="stage-molds" aria-selected="false">Composites</button>
         </div>
-        <div class="main-content">
-            <h2 style="padding-top: 2rem;">KEY TECHNICAL SKILLS</h2>
-            <p></p>
-            <div class="distributed-container">
-                <div class="distributed-column">
-                    <div class="sidebox-imgcol"><img src="06-02-images\3dexperience.png" alt="3dexperience-logo"></div>
-                    <p><b>3DEXPERIENCE (CATIA)</b></p>
-                    <p>Design, Validation & PLM</p>
-                </div>
-                <div class="distributed-column">
-                    <div class="sidebox-imgcol"><img src="06-02-images\vba-logo.svg" alt="auto-cad-logo"></div>
-                    <p><b>EXCEL VBA • SQL</b></p>
-                    <p>Solutions with Data</p>
-                </div>
-                <div class="distributed-column">
-                    <div class="sidebox-imgcol"><img src="06-02-images\ansys-logo.png" alt="ansys-logo"></div>
-                    <p><b>ANSYS FEA / CFD</b></p>
-                    <p>Validation</p>
-                </div>
-            </div>
-            <p style="text-align: center;">GD&T (ASME Y14.5) • ABAQUS CAE • Python • SQL • R Studio • 3D Printing
-                (FDM/SLA) • Metal Fabrication • Composites Fabrication</p>
+        <div class="stage-caption" role="tabpanel" id="stage-about" aria-labelledby="tab-about">
+          <p>With Aurora at the University of Toronto.</p>
+          <a class="button" href="about.html">About me</a>
         </div>
-
-    </main>
-
-    <script>
-        const toggle = document.querySelector('.menu-toggle');
-        const menu = document.querySelector('.menu');
-        toggle.addEventListener('click', () => { menu.classList.toggle('show'); });
-    </script>
-    <footer class="container">
-        <div class="foot-element">
-            <div class="foot-row">
-                <div class="foot-column foot-column-50">
-                    <h3></h3>
-                    <p>Hosted on GitHub</p>
-                </div>
-                <div class="foot-column foot-column-25">
-                    <h3><b>CONTACT</b></h3>
-                    <p><a href="mailto:kai.hashimoto1@outlook.com">Email</a></p>
-                    <p><a href="https://www.linkedin.com/in/kai-hashimoto/" target="_blank">LinkedIn</a></p>
-                </div>
-                <div class="foot-column foot-column-25">
-                    <h3><b>DISCOVER</b></h3>
-                    <p><a href="index.html">Home</a></p>
-                    <p><a href="projects.html">Projects</a></p>
-                    <p><a href="resume.html">Resume</a></p>
-                    <p><a href="journals.html">Personal Memos</a></p>
-                </div>
-            </div>
+        <div class="stage-caption" role="tabpanel" id="stage-aurora" aria-labelledby="tab-aurora" hidden>
+          <p>Our lightest car yet, built around one number: race time.</p>
+          <a class="button" href="projects-aurora-overview.html">See the project</a>
         </div>
-    </footer>
+        <div class="stage-caption" role="tabpanel" id="stage-shell" aria-labelledby="tab-shell" hidden>
+          <p>More than 40 iterations in CAD and CFD, in two months.</p>
+          <a class="button" href="projects-aero-design.html">See the project</a>
+        </div>
+        <div class="stage-caption" role="tabpanel" id="stage-molds" aria-labelledby="tab-molds" hidden>
+          <p>Plug, mold, part. A prototype car built in eight months.</p>
+          <a class="button" href="projects-aurora-mfg.html">See the project</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" data-tone="light" id="work">
+      <div class="work-head">
+        <h2 class="title">Work</h2>
+        <div class="glass" role="tablist" aria-label="Employers">
+          <button role="tab" id="tab-skydio" aria-controls="work-skydio" aria-selected="true">Skydio</button>
+          <button role="tab" id="tab-kepler" aria-controls="work-kepler" aria-selected="false">Kepler</button>
+          <button role="tab" id="tab-safran" aria-controls="work-safran" aria-selected="false">Safran</button>
+          <button role="tab" id="tab-bluesky" aria-controls="work-bluesky" aria-selected="false">Blue Sky</button>
+        </div>
+      </div>
+      <div class="panels">
+        <article class="role" role="tabpanel" id="work-skydio" aria-labelledby="tab-skydio">
+          <div class="role-claim">
+            <h3 class="heading">Eight torque controllers on one log, shipped within a week.</h3>
+            <p>Manufacturing Design Engineering Intern<br>Hayward, CA<br>May to August 2026</p>
+          </div>
+          <ul>
+            <li>Wrote a logging service in Python and PostgreSQL that reads eight Atlas Copco MTF6000 controllers over TCP/IP across the R10 line. It sees about 300 uses a day and is used to inspect QC failures on the composite frame subassembly.</li>
+            <li>Distilled 12 disjointed Databricks dashboards into a single query covering cycle time, first pass yield, availability and completions.</li>
+            <li>Built a torque analysis tool that finds seat and clamping torque for PT screws. Production staff can now collect the data themselves, which saves each engineer two to three hours a week.</li>
+            <li>Prevented a full-line shutdown on 24 hours’ notice by recovering 2,500 USD of propellers. Led the rework strategy, instructions and parts routing while a back-up supplier was still two weeks away.</li>
+            <li>Designed prototype tests for SD card identification, lockout and memory wipe, run from a Raspberry Pi.</li>
+          </ul>
+        </article>
+        <article class="role" role="tabpanel" id="work-kepler" aria-labelledby="tab-kepler">
+          <div class="role-claim">
+            <h3 class="heading">An Arena PLM rollout delivered in 45 days, six weeks early.</h3>
+            <p>Manufacturing Engineering Intern<br>Toronto, ON<br>January to April 2026</p>
+          </div>
+          <ul>
+            <li>Owned the Arena PLM implementation and was the main contact for it inside and outside the company.</li>
+            <li>Automated the transfer of more than 3,000 components with scripts in JavaScript and Python, and integrated Arena with the MES.</li>
+            <li>Built a Slack app on a Linux VM that notifies the team when an engineering change order is released.</li>
+          </ul>
+        </article>
+        <article class="role" role="tabpanel" id="work-safran" aria-labelledby="tab-safran">
+          <div class="role-claim">
+            <h3 class="heading">Every CAD model behind the site’s most popular part, overhauled for CNC.</h3>
+            <p>Manufacturing Engineering Intern<br>Ajax, ON<br>July 2024 to August 2025</p>
+          </div>
+          <ul>
+            <li>Overhauled the final and all 26 intermediate production models in CATIA V5 for CNC programming, with engineering drawings to ASME Y14.5.</li>
+            <li>Redesigned a hoisting fixture to cut it from 66 to 38 lb while maintaining strength, validated in ABAQUS CAE.</li>
+            <li>Automated ABAQUS setup in Python, taking it from 30 to 40 minutes down to under 30 seconds.</li>
+            <li>Wrote a nonconformance reporting framework in VBA and published over 50 instructions to bring parts back into conformance.</li>
+          </ul>
+        </article>
+        <article class="role" role="tabpanel" id="work-bluesky" aria-labelledby="tab-bluesky">
+          <div class="role-claim">
+            <h3 class="heading">Fifty students, a 161,000 USD budget and one solar car.</h3>
+            <p>Team Manager, Blue Sky Solar Racing<br>Toronto, ON<br>November 2023 to September 2025</p>
+          </div>
+          <ul>
+            <li>Led a team of over 50 undergraduates to build a solar-powered endurance vehicle for the 2025 Formula Sun Grand Prix.</li>
+            <li>Ran composites manufacturing end to end: budget, procurement, partner schedules, mold making and resin infusion of over 80 m² of carbon fiber and Kevlar.</li>
+            <li>Moved the whole team onto ENOVIA PLM through workshops and training modules.</li>
+            <li>Finished within 3% of design weight. The previous car was off by 11.2%.</li>
+            <li>Built a RAID 5 NAS on TrueNAS that peaks at 50 MB/s, hosts a Linux VM and is reachable remotely over Tailscale.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="band" data-tone="dark" id="tools">
+      <h2 class="title">Tools, and where I’ve used them</h2>
+      <div class="tools-group">
+        <h3>Engineering design</h3>
+        <dl>
+          <div><dt>CATIA V5 / V6</dt><dd>27 production models at Safran, and the Aurora aeroshell</dd></div>
+          <div><dt>ENOVIA</dt><dd>Revision control on 40+ aeroshell iterations, then the whole team</dd></div>
+          <div><dt>GD&amp;T (ASME Y14.5)</dt><dd>Suspension drawings for Aurora, production drawings at Safran</dd></div>
+          <div><dt>AutoCAD, part, surface and assembly design</dt></div>
+        </dl>
+      </div>
+      <div class="tools-group">
+        <h3>Modeling and simulation</h3>
+        <dl>
+          <div><dt>ABAQUS CAE</dt><dd>Shop fixture strength, including a lighter hoisting fixture</dd></div>
+          <div><dt>ANSYS Fluent / Mechanical</dt><dd>Aeroshell CFD, with a mesh study that cut cell count by 40.4%</dd></div>
+          <div><dt>Aspen Plus / HYSYS</dt></div>
+        </dl>
+      </div>
+      <div class="tools-group">
+        <h3>Programming and data</h3>
+        <dl>
+          <div><dt>Python</dt><dd>Torque logging at Skydio, PLM migration at Kepler, ABAQUS setup at Safran</dd></div>
+          <div><dt>PostgreSQL</dt><dd>Torque records from eight Atlas Copco controllers</dd></div>
+          <div><dt>Databricks</dt><dd>12 production dashboards reduced to one query</dd></div>
+          <div><dt>JavaScript</dt><dd>Arena PLM automation at Kepler</dd></div>
+          <div><dt>Excel VBA</dt><dd>A race-time solver with 17 vehicle parameters</dd></div>
+          <div><dt>Claude Code, Java, MATLAB</dt></div>
+        </dl>
+      </div>
+      <div class="tools-group">
+        <h3>Fabrication</h3>
+        <dl>
+          <div><dt>Composites</dt><dd>Over 80 m² of carbon fiber and Kevlar, infused</dd></div>
+          <div><dt>Mold design and manufacturing</dt><dd>A six-segment aeroshell, taken from plug to mold to part</dd></div>
+          <div><dt>Process planning</dt><dd>Rework routing at Skydio, production scheduling at Blue Sky</dd></div>
+          <div><dt>Metal fabrication, 3D printing (FDM, SLA)</dt></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer data-tone="dark">
+    <a class="mail" href="mailto:kai.hashimoto1@outlook.com">kai.hashimoto1@outlook.com</a>
+    <div class="foot-links">
+      <a href="https://www.linkedin.com/in/kai-hashimoto/">LinkedIn</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="resume.html">Resume</a>
+      <a href="journals.html">Personal memos</a>
+    </div>
+  </footer>
+
+  <script src="assets/glass.js"></script>
+  <script src="assets/site.js"></script>
 </body>
 
 </html>
